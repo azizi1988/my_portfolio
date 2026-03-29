@@ -1,0 +1,1 @@
+web: gunicorn myportofolio.wsgi:application

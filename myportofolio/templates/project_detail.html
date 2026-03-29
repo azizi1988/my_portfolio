@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{{ project.title }} - Mohamed Nouredine{% endblock %}
+
+{% block content %}
+<section class="project-detail py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="{% url 'portfolio:index' %}#projects">{% trans "Solutions" %}</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">{{ project.title }}</li>
+                    </ol>
+                </nav>
+                
+                <h1 class="display-4 mb-4">{{ project.title }}</h1>
+                
+                {% if project.image %}
+                    <img src="{{ project.image.url }}" alt="{{ project.title }}" class="img-fluid rounded mb-4">
+                {% endif %}
+                
+                <div class="project-content mb-5">
+                    <h3>{% trans "Description" %}</h3>
+                    <div>{{ project.description|safe }}</div>
+                </div>
+                
+                {% if project.objective %}
+                <div class="project-content mb-5">
+                    <h3>{% trans "Objectif du projet" %}</h3>
+                    <div>{{ project.objective|safe }}</div>
+                </div>
+                {% endif %}
+                
+                <div class="project-content mb-5">
+                    <h3>{% trans "Technologies utilisées" %}</h3>
+                    <div class="tech-list">
+                        {% for tech in project.technologies.all %}
+                            <span class="tech-badge">{{ tech.name }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+                
+                {% if project.features %}
+                <div class="project-content mb-5">
+                    <h3>{% trans "Fonctionnalités principales" %}</h3>
+                    <ul>
+                        {% for feature in project.features.split|slice:":15" %}
+                            {% if feature|length > 2 %}
+                                <li>{{ feature }}</li>
+                            {% endif %}
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+                
+                {% if project.results %}
+                <div class="project-content mb-5">
+                    <h3>{% trans "Résultats obtenus" %}</h3>
+                    <div>{{ project.results|safe }}</div>
+                </div>
+                {% endif %}
+                
+                {% if project.project_url or project.github_url %}
+                <div class="project-links mb-5">
+                    {% if project.project_url %}
+                        <a href="{{ project.project_url }}" target="_blank" class="btn btn-primary">{% trans "Voir le projet" %}</a>
+                    {% endif %}
+                    {% if project.github_url %}
+                        <a href="{{ project.github_url }}" target="_blank" class="btn btn-outline-light">{% trans "Code source" %}</a>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                {% if similar_projects %}
+                <div class="similar-projects mt-5">
+                    <h3>{% trans "Projets similaires" %}</h3>
+                    <div class="row">
+                        {% for similar in similar_projects %}
+                            <div class="col-md-4 mb-3">
+                                <div class="card bg-dark">
+                                    {% if similar.image %}
+                                        <img src="{{ similar.image.url }}" class="card-img-top" alt="{{ similar.title }}">
+                                    {% endif %}
+                                    <div class="card-body">
+                                        <h5 class="card-title">{{ similar.title }}</h5>
+                                        <a href="{% url 'portfolio:project_detail' similar.pk %}" class="btn btn-sm btn-primary">{% trans "Voir" %}</a>
+                                    </div>
+                                </div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

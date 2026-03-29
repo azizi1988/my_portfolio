@@ -1,0 +1,233 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <div class="row min-vh-100 align-items-center">
+            <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                <h1 class="hero-title">
+                    AZIZI Mohamed Nouredine
+                    <span class="typed-text"></span>
+                </h1>
+                <p class="hero-subtitle">{% trans "Développeur de Solutions Métier & Applications Professionnelles" %}</p>
+                <div class="hero-buttons mt-4">
+                    <a href="#projects" class="btn btn-primary btn-lg">{% trans "Voir mes solutions" %}</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">{% trans "Me contacter" %}</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6" data-aos="fade-right">
+                <h2 class="section-title">{% trans "À propos de moi" %}</h2>
+                <div class="about-content">
+                    <p>{% trans "Développeur spécialisé dans la création de solutions logicielles pour la gestion industrielle, médicale et administrative." %}</p>
+                    <p>{% trans "Avec plusieurs années d'expérience dans le développement d'applications métier, je transforme les besoins complexes en solutions logicielles robustes et performantes. Mon expertise couvre l'ensemble du cycle de vie des applications, de l'analyse des besoins jusqu'au déploiement et à la maintenance." %}</p>
+                    <div class="impact-stats mt-4">
+                        <div class="row">
+                            <div class="col-6 col-md-3 mb-3">
+                                <div class="stat-item">
+                                    <i class="fas fa-project-diagram"></i>
+                                    <span class="stat-number">10+</span>
+                                    <span class="stat-label">{% trans "Projets livrés" %}</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3">
+                                <div class="stat-item">
+                                    <i class="fas fa-users"></i>
+                                    <span class="stat-number">50+</span>
+                                    <span class="stat-label">{% trans "Utilisateurs actifs" %}</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3">
+                                <div class="stat-item">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span class="stat-number">99%</span>
+                                    <span class="stat-label">{% trans "Satisfaction client" %}</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3">
+                                <div class="stat-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span class="stat-number">24/7</span>
+                                    <span class="stat-label">{% trans "Support technique" %}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-highlights">
+                    <h3>{% trans "Impact réel" %}</h3>
+                    <div class="highlight-item">
+                        <i class="fas fa-robot"></i>
+                        <div>
+                            <h4>{% trans "Automatisation des tâches" %}</h4>
+                            <p>{% trans "Réduction du temps de traitement jusqu'à 70% grâce à l'automatisation des processus métier" %}</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h4>{% trans "Réduction des erreurs" %}</h4>
+                            <p>{% trans "Qualité des données améliorée de 95% avec des contrôles de validation avancés" %}</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-chart-pie"></i>
+                        <div>
+                            <h4>{% trans "Optimisation du suivi technique" %}</h4>
+                            <p>{% trans "Visibilité en temps réel sur les KPIs et tableaux de bord personnalisés" %}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">{% trans "Compétences Techniques" %}</h2>
+        <div class="row">
+            <div class="col-lg-6" data-aos="fade-right">
+                <h3>{% trans "Backend & Base de données" %}</h3>
+                {% for skill in skills %}
+                    {% if skill.category == 'backend' or skill.category == 'database' %}
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">{{ skill.name }}</span>
+                                <span class="skill-percent">{{ skill.level }}%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: {{ skill.level }}%"></div>
+                            </div>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <h3>{% trans "Frontend & DevOps" %}</h3>
+                {% for skill in skills %}
+                    {% if skill.category == 'frontend' or skill.category == 'tools' %}
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">{{ skill.name }}</span>
+                                <span class="skill-percent">{{ skill.level }}%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: {{ skill.level }}%"></div>
+                            </div>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+    <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">{% trans "Solutions Développées" %}</h2>
+        <div class="row">
+            {% for project in projects %}
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="{{ forloop.counter0|add:100 }}">
+                    <div class="project-card">
+                        {% if project.image %}
+                            <img src="{{ project.image.url }}" alt="{{ project.title }}" class="project-image">
+                        {% else %}
+                            <div class="project-image-placeholder">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        {% endif %}
+                        <div class="project-content">
+                            <h3>{{ project.title }}</h3>
+                            <p>{{ project.subtitle|truncatechars:100 }}</p>
+                            <div class="project-tech">
+                                {% for tech in project.technologies.all|slice:":4" %}
+                                    <span class="tech-badge">{{ tech.name }}</span>
+                                {% endfor %}
+                            </div>
+                            <a href="{% url 'portfolio:project_detail' project.pk %}" class="btn btn-primary btn-sm">
+                                {% trans "En savoir plus" %}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">{% trans "Me Contacter" %}</h2>
+        <div class="row">
+            <div class="col-lg-5" data-aos="fade-right">
+                <div class="contact-info">
+                    <h3>{% trans "Discutons de votre projet" %}</h3>
+                    <p>{% trans "Je suis disponible pour discuter de vos besoins et comment je peux vous aider à les concrétiser." %}</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>azizi.mednoureddine@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+213 556 478 856</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span>linkedin.com/in/azizi-mohamed-noureddine/</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/azizi1988</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7" data-aos="fade-left">
+                <form method="post" class="contact-form">
+                    {% csrf_token %}
+                    {% if messages %}
+                        {% for message in messages %}
+                            <div class="alert alert-{{ message.tags }}">{{ message }}</div>
+                        {% endfor %}
+                    {% endif %}
+                    <div class="mb-3">
+                        <label for="{{ contact_form.name.id_for_label }}" class="form-label">{% trans "Nom complet" %}</label>
+                        {{ contact_form.name }}
+                    </div>
+                    <div class="mb-3">
+                        <label for="{{ contact_form.email.id_for_label }}" class="form-label">{% trans "Email" %}</label>
+                        {{ contact_form.email }}
+                    </div>
+                    <div class="mb-3">
+                        <label for="{{ contact_form.subject.id_for_label }}" class="form-label">{% trans "Sujet" %}</label>
+                        {{ contact_form.subject }}
+                    </div>
+                    <div class="mb-3">
+                        <label for="{{ contact_form.message.id_for_label }}" class="form-label">{% trans "Message" %}</label>
+                        {{ contact_form.message }}
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                        {% trans "Envoyer le message" %}
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

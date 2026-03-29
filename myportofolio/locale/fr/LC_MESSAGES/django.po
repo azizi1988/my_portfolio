@@ -1,0 +1,136 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Traductions des chaînes
+msgid "Accueil"
+msgstr "Accueil"
+
+msgid "À propos"
+msgstr "À propos"
+
+msgid "Compétences"
+msgstr "Compétences"
+
+msgid "Solutions"
+msgstr "Solutions"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Développeur de Solutions Métier"
+msgstr "Développeur de Solutions Métier"
+
+msgid "Développeur de Solutions Métier & Applications Professionnelles"
+msgstr "Développeur de Solutions Métier & Applications Professionnelles"
+
+msgid "Voir mes solutions"
+msgstr "Voir mes solutions"
+
+msgid "Me contacter"
+msgstr "Me contacter"
+
+msgid "À propos de moi"
+msgstr "À propos de moi"
+
+msgid "Impact réel"
+msgstr "Impact réel"
+
+msgid "Compétences Techniques"
+msgstr "Compétences Techniques"
+
+msgid "Solutions Développées"
+msgstr "Solutions Développées"
+
+msgid "En savoir plus"
+msgstr "En savoir plus"
+
+msgid "Me Contacter"
+msgstr "Me Contacter"
+
+msgid "Discutons de votre projet"
+msgstr "Discutons de votre projet"
+
+msgid "Nom complet"
+msgstr "Nom complet"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Sujet"
+msgstr "Sujet"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Envoyer le message"
+msgstr "Envoyer le message"
+
+msgid "Votre message a été envoyé avec succès !"
+msgstr "Votre message a été envoyé avec succès !"
+
+msgid "Erreur lors de l'envoi du message."
+msgstr "Erreur lors de l'envoi du message."
+
+msgid "Tous droits réservés."
+msgstr "Tous droits réservés."
+
+msgid "Liens rapides"
+msgstr "Liens rapides"
+
+msgid "Suivez-moi"
+msgstr "Suivez-moi"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Objectif du projet"
+msgstr "Objectif du projet"
+
+msgid "Technologies utilisées"
+msgstr "Technologies utilisées"
+
+msgid "Fonctionnalités principales"
+msgstr "Fonctionnalités principales"
+
+msgid "Résultats obtenus"
+msgstr "Résultats obtenus"
+
+msgid "Voir le projet"
+msgstr "Voir le projet"
+
+msgid "Code source"
+msgstr "Code source"
+
+msgid "Projets similaires"
+msgstr "Projets similaires"
+
+msgid "Voir"
+msgstr "Voir"
+
+msgid "Projets livrés"
+msgstr "Projets livrés"
+
+msgid "Utilisateurs actifs"
+msgstr "Utilisateurs actifs"
+
+msgid "Satisfaction client"
+msgstr "Satisfaction client"
+
+msgid "Support technique"
+msgstr "Support technique"

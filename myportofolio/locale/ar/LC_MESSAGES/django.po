@@ -1,0 +1,136 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Traductions en arabe
+msgid "Accueil"
+msgstr "الرئيسية"
+
+msgid "À propos"
+msgstr "عني"
+
+msgid "Compétences"
+msgstr "المهارات"
+
+msgid "Solutions"
+msgstr "الحلول"
+
+msgid "Contact"
+msgstr "اتصل بي"
+
+msgid "Développeur de Solutions Métier"
+msgstr "مطور حلول الأعمال"
+
+msgid "Développeur de Solutions Métier & Applications Professionnelles"
+msgstr "مطور حلول الأعمال والتطبيقات المهنية"
+
+msgid "Voir mes solutions"
+msgstr "شاهد حلولي"
+
+msgid "Me contacter"
+msgstr "اتصل بي"
+
+msgid "À propos de moi"
+msgstr "عني"
+
+msgid "Impact réel"
+msgstr "تأثير حقيقي"
+
+msgid "Compétences Techniques"
+msgstr "المهارات التقنية"
+
+msgid "Solutions Développées"
+msgstr "الحلول المطورة"
+
+msgid "En savoir plus"
+msgstr "اعرف المزيد"
+
+msgid "Me Contacter"
+msgstr "اتصل بي"
+
+msgid "Discutons de votre projet"
+msgstr "لنتحدث عن مشروعك"
+
+msgid "Nom complet"
+msgstr "الاسم الكامل"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Sujet"
+msgstr "الموضوع"
+
+msgid "Message"
+msgstr "الرسالة"
+
+msgid "Envoyer le message"
+msgstr "إرسال الرسالة"
+
+msgid "Votre message a été envoyé avec succès !"
+msgstr "تم إرسال رسالتك بنجاح!"
+
+msgid "Erreur lors de l'envoi du message."
+msgstr "حدث خطأ أثناء إرسال الرسالة."
+
+msgid "Tous droits réservés."
+msgstr "جميع الحقوق محفوظة."
+
+msgid "Liens rapides"
+msgstr "روابط سريعة"
+
+msgid "Suivez-moi"
+msgstr "تابعني"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Objectif du projet"
+msgstr "هدف المشروع"
+
+msgid "Technologies utilisées"
+msgstr "التقنيات المستخدمة"
+
+msgid "Fonctionnalités principales"
+msgstr "الوظائف الرئيسية"
+
+msgid "Résultats obtenus"
+msgstr "النتائج المحققة"
+
+msgid "Voir le projet"
+msgstr "شاهد المشروع"
+
+msgid "Code source"
+msgstr "الكود المصدري"
+
+msgid "Projets similaires"
+msgstr "مشاريع مشابهة"
+
+msgid "Voir"
+msgstr "عرض"
+
+msgid "Projets livrés"
+msgstr "مشاريع منجزة"
+
+msgid "Utilisateurs actifs"
+msgstr "مستخدمين نشطين"
+
+msgid "Satisfaction client"
+msgstr "رضا العملاء"
+
+msgid "Support technique"
+msgstr "الدعم الفني"
